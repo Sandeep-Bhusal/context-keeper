@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "Context Keeper — AI Chat Transfer",
+  "version": "1.0.0",
+  "description": "Capture your AI conversation and paste it into any other AI. Works on Claude, ChatGPT, Gemini, Grok & more. 100% local — no data ever leaves your browser.",
+
+  "permissions": ["clipboardWrite"],
+
+  "content_scripts": [
+    {
+      "matches": [
+        "*://claude.ai/*",
+        "*://chatgpt.com/*",
+        "*://gemini.google.com/*",
+        "*://grok.com/*",
+        "*://www.perplexity.ai/*",
+        "*://chat.deepseek.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Context Keeper",
+    "default_icon": {
+      "16":  "icons/icon16.png",
+      "48":  "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+
+  "icons": {
+    "16":  "icons/icon16.png",
+    "48":  "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

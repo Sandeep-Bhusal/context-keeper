@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Context Keeper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+
+    <!-- Header -->
+    <div class="popup-header">
+      <span class="popup-logo">📋</span>
+      <div class="popup-title-group">
+        <h1 class="popup-title">Context Keeper</h1>
+        <p class="popup-sub">AI Conversation Transfer</p>
+      </div>
+    </div>
+
+    <!-- Status indicator -->
+    <div class="status-bar" id="status-bar">
+      <span class="status-dot" id="status-dot"></span>
+      <span class="status-text" id="status-text">Loading...</span>
+    </div>
+
+    <!-- Supported platforms -->
+    <section class="section">
+      <p class="section-label">✅ Supported Platforms</p>
+      <div class="chip-grid">
+        <span class="chip">🟠 Claude</span>
+        <span class="chip">🟢 ChatGPT</span>
+        <span class="chip">🔵 Gemini</span>
+        <span class="chip">⚫ Grok</span>
+        <span class="chip">🟣 Perplexity</span>
+        <span class="chip">🔷 DeepSeek</span>
+      </div>
+    </section>
+
+    <!-- How to use -->
+    <section class="section">
+      <p class="section-label">📖 How to Use</p>
+      <ol class="steps">
+        <li>Go to any AI chat above and have a conversation</li>
+        <li>Click the <strong>📋 Copy Context</strong> button at the bottom-right</li>
+        <li>Choose <strong>Full Context</strong> or <strong>Smart Summary</strong></li>
+        <li>Click <strong>Copy to Clipboard</strong></li>
+        <li>Open any other AI, paste, and continue!</li>
+      </ol>
+    </section>
+
+    <!-- Privacy note -->
+    <section class="section privacy-section">
+      <p class="section-label">🔒 Privacy Guarantee</p>
+      <p class="privacy-text">
+        This extension reads your conversations <strong>only inside your browser tab</strong>.
+        No data is ever sent to any server. No account needed. No tracking.
+        You can read every line of code yourself.
+      </p>
+    </section>
+
+    <!-- Footer -->
+    <div class="popup-footer">
+      <a href="https://github.com" target="_blank" class="footer-link" title="Open source — inspect the code">
+        📂 Open Source
+      </a>
+      <span class="footer-version">v1.0.0</span>
+    </div>
+
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
